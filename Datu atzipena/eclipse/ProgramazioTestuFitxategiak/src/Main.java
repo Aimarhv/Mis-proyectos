@@ -14,19 +14,19 @@ public class Main {
     // ===================== DATUAK =====================
     // Hasierako taula: 1. aukerak fitxategia hauekin betetzeko baino ez da erabiltzen
     static final Kontzertua[] TAULA = {
-            new Kontzertua(1, "DONNY BENET (post-disco, Sydney)", LocalDate.of(2019, 2, 5), LocalTime.of(21, 0), 7.00, 10.00),
-            new Kontzertua(2, "DAVID PALOMAR + RAFAEL RODRIGUEZ", LocalDate.of(2019, 2, 7), LocalTime.of(20, 0), 15.00, 18.00),
-            new Kontzertua(3, "FERNANDO ALFARO (pop, indie, rock, Albacete)", LocalDate.of(2019, 2, 8), LocalTime.of(21, 0), 10.00, 13.00),
-            new Kontzertua(4, "YUNG BEEF DJ SET (trap, reggaeton, dancehall)", LocalDate.of(2019, 2, 8), LocalTime.of(23, 59), 11.00, 15.00),
-            new Kontzertua(5, "15 YEARS OF PHONICA: ROMAN FLUGEL + SIMONE", LocalDate.of(2019, 2, 9), LocalTime.of(23, 59), 11.00, 15.00),
-            new Kontzertua(6, "LOS HERMANOS CUBERO (folk, americana, acordeon)", LocalDate.of(2019, 2, 9), LocalTime.of(22, 0), 8.00, 11.00),
-            new Kontzertua(7, "WREKMEISTER HARMONIES (post-rock, metal)", LocalDate.of(2019, 2, 11), LocalTime.of(20, 0), 10.00, 13.00),
-            new Kontzertua(8, "IZAR & STAR: JUANJO NAVAS (flamenco) + SON", LocalDate.of(2019, 2, 14), LocalTime.of(20, 0), 8.00, 10.00),
-            new Kontzertua(9, "LOS TIKI PHANTOMS (surf, r'n'r, BCN) + MONTE", LocalDate.of(2019, 2, 15), LocalTime.of(21, 0), 10.00, 13.00),
-            new Kontzertua(10, "GUS DAPPERTON (new wave, synth, dream-pop)", LocalDate.of(2019, 2, 16), LocalTime.of(21, 0), 10.00, 15.00),
-            new Kontzertua(11, "ID: GIULIANO LOMONTE (deep, tech, hypnotic)", LocalDate.of(2019, 2, 16), LocalTime.of(23, 59), 11.00, 15.00),
-            new Kontzertua(12, "ROBBY PEOPLES & THE CONGRESS (rock&roll)", LocalDate.of(2019, 2, 17), LocalTime.of(20, 30), 10.00, 13.00),
-            new Kontzertua(13, "KAMCHATKA (hard rock, stoner, blues, SWE)", LocalDate.of(2019, 2, 19), LocalTime.of(20, 30), 10.00, 13.00)
+            new Kontzertua(1, "DONNY BENET (post-disco, Sydney)", LocalDate.of(2019, 2, 5), LocalTime.of(21, 0), 7.00, 10.00, false),
+            new Kontzertua(2, "DAVID PALOMAR + RAFAEL RODRIGUEZ", LocalDate.of(2019, 2, 7), LocalTime.of(20, 0), 15.00, 18.00, true),
+            new Kontzertua(3, "FERNANDO ALFARO (pop, indie, rock, Albacete)", LocalDate.of(2019, 2, 8), LocalTime.of(21, 0), 10.00, 13.00, false),
+            new Kontzertua(4, "YUNG BEEF DJ SET (trap, reggaeton, dancehall)", LocalDate.of(2019, 2, 8), LocalTime.of(23, 59), 11.00, 15.00, true),
+            new Kontzertua(5, "15 YEARS OF PHONICA: ROMAN FLUGEL + SIMONE", LocalDate.of(2019, 2, 9), LocalTime.of(23, 59), 11.00, 15.00, false),
+            new Kontzertua(6, "LOS HERMANOS CUBERO (folk, americana, acordeon)", LocalDate.of(2019, 2, 9), LocalTime.of(22, 0), 8.00, 11.00, false),
+            new Kontzertua(7, "WREKMEISTER HARMONIES (post-rock, metal)", LocalDate.of(2019, 2, 11), LocalTime.of(20, 0), 10.00, 13.00, false),
+            new Kontzertua(8, "IZAR & STAR: JUANJO NAVAS (flamenco) + SON", LocalDate.of(2019, 2, 14), LocalTime.of(20, 0), 8.00, 10.00, false),
+            new Kontzertua(9, "LOS TIKI PHANTOMS (surf, r'n'r, BCN) + MONTE", LocalDate.of(2019, 2, 15), LocalTime.of(21, 0), 10.00, 13.00, false),
+            new Kontzertua(10, "GUS DAPPERTON (new wave, synth, dream-pop)", LocalDate.of(2019, 2, 16), LocalTime.of(21, 0), 10.00, 15.00, false),
+            new Kontzertua(11, "ID: GIULIANO LOMONTE (deep, tech, hypnotic)", LocalDate.of(2019, 2, 16), LocalTime.of(23, 59), 11.00, 15.00, false),
+            new Kontzertua(12, "ROBBY PEOPLES & THE CONGRESS (rock&roll)", LocalDate.of(2019, 2, 17), LocalTime.of(20, 30), 10.00, 13.00, false),
+            new Kontzertua(13, "KAMCHATKA (hard rock, stoner, blues, SWE)", LocalDate.of(2019, 2, 19), LocalTime.of(20, 30), 10.00, 13.00, false)
     };
 
     // ===================== MAIN =====================
@@ -64,9 +64,26 @@ public class Main {
             // Ibilbidea hutsik badago, programa dagoen direktorioa erabiltzen dut
             File dir = ibilbidea.isEmpty() ? new File(System.getProperty("user.dir")) : new File(ibilbidea);
 
-            if (!dir.isDirectory()) {
-                System.out.println("Errorea: ibilbide hori ez da existitzen edo ez da direktorio bat.\n");
+            if (dir.exists() && !dir.isDirectory()) {
+                System.out.println("Errorea: ibilbide hori fitxategi bat da, ez direktorio bat.\n");
                 continue; // berriro hasieratik
+            }
+            if (!dir.exists()) {
+                // Ibilbidea ez bada existitzen, sortu egiten da (baieztapenarekin)
+                System.out.println("Ibilbide hori ez da existitzen.");
+                if (!Sarrera.baieztatu("Direktorioa sortu nahi duzu?")) {
+                    if (!Sarrera.baieztatu("Beste ibilbide bat aukeratu nahi duzu?")) {
+                        return null;
+                    }
+                    System.out.println();
+                    continue;
+                }
+                if (dir.mkdirs()) {
+                    System.out.println("Direktorioa sortu da: " + dir.getAbsolutePath());
+                } else {
+                    System.out.println("Errorea: ezin izan da direktorioa sortu.\n");
+                    continue;
+                }
             }
             String izena = Sarrera.irakurriFitxategiIzena("Fitxategiaren izena: ");
             File f = new File(dir, izena).getAbsoluteFile();
@@ -237,7 +254,7 @@ public class Main {
         if (k == null) {
             System.out.println("Ez dago " + kodea + " kodea duen erregistrorik.");
         } else {
-            System.out.println(k);
+            System.out.println(k.xehetasunak());
         }
     }
 
@@ -268,8 +285,9 @@ public class Main {
         LocalTime hora = Sarrera.irakurriOrdua("Ordua (oo:mm): ");
         double taquilla = Sarrera.irakurriErreala("Taquilla prezioa: ");
         double precio = Sarrera.irakurriErreala("Prezioa: ");
+        boolean agortuta = Sarrera.irakurriBaiEz("Sarrerak agortuta daude?", null);
 
-        Kontzertua berria = new Kontzertua(kodea, taldea, dia, hora, taquilla, precio);
+        Kontzertua berria = new Kontzertua(kodea, taldea, dia, hora, taquilla, precio, agortuta);
         if (KontzertuFitxategia.gehitu(f, berria)) {
             System.out.println("Erregistroa gehitu da.");
         } else {
@@ -287,7 +305,7 @@ public class Main {
             return;
         }
         // Erregistroa erakusten dut, erabiltzaileak ziur dagoen ikus dezan
-        System.out.println(k);
+        System.out.println(k.xehetasunak());
         if (!Sarrera.baieztatu("Erregistro hau ezabatu nahi duzu?")) {
             System.out.println("Eragiketa bertan behera utzi da.");
             return;
@@ -339,7 +357,8 @@ public class Main {
             System.out.println("Ez dago " + kodea + " kodea duen erregistrorik.");
             return;
         }
-        System.out.println("Oraingo datuak: " + k);
+        System.out.println("Oraingo datuak:");
+        System.out.println(k.xehetasunak());
         System.out.println("(ENTER sakatu eremu bat aldatu gabe uzteko)");
 
         // Kodea aldatzen bada, ezin da beste erregistro baten berdina izan
@@ -355,9 +374,10 @@ public class Main {
         LocalTime hora = Sarrera.irakurriOrdua("Ordua (oo:mm): ", k.getHora());
         double taquilla = Sarrera.irakurriErreala("Taquilla prezioa: ", k.getTaquilla());
         double precio = Sarrera.irakurriErreala("Prezioa: ", k.getPrecio());
+        boolean agortuta = Sarrera.irakurriBaiEz("Sarrerak agortuta daude?", k.isAgortuta());
 
         // Datu berriekin objektu berria sortzen dut eta zaharra ordezkatzen dut fitxategian
-        Kontzertua berria = new Kontzertua(kodeBerria, taldea, dia, hora, taquilla, precio);
+        Kontzertua berria = new Kontzertua(kodeBerria, taldea, dia, hora, taquilla, precio, agortuta);
         if (KontzertuFitxategia.aldatu(f, kodea, berria)) {
             System.out.println("Erregistroa aldatu da.");
         }

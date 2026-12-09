@@ -90,6 +90,10 @@ public class KontzertuFitxategia {
             Kontzertua k = Kontzertua.fromLine(lerroa);
             // toLowerCase(): maiuskulak/minuskulak berdin tratatzeko
             if (k != null && k.getTaldea().toLowerCase().contains(hitza.toLowerCase())) {
+                if (kop == 0) {
+                    // lehen erregistroa aurkitzean zutabeen izenburuak inprimatzen dira
+                    System.out.println(Kontzertua.goiburua());
+                }
                 System.out.println(k);
                 kop++;
             }

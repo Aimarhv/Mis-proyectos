@@ -134,6 +134,21 @@ public class Sarrera {
         }
     }
 
+    /** Eremu logikoa irakurtzen du (Bai = true, Ez = false). ENTER sakatuz lehenetsia mantentzen da. */
+    public static boolean irakurriBaiEz(String mezua, Boolean lehenetsia) {
+        String oharra = "";
+        if (lehenetsia != null) {
+            oharra = "[" + (lehenetsia ? "Bai" : "Ez") + "] ";
+        }
+        while (true) {
+            String s = irakurriLerroa(mezua + " (Bai/Ez) " + oharra).toLowerCase();
+            if (s.isEmpty() && lehenetsia != null) return lehenetsia;
+            if (s.equals("bai")) return true;
+            if (s.equals("ez")) return false;
+            System.out.println(" Errorea: 'bai' edo 'ez' idatzi.");
+        }
+    }
+
     /** Baiezkoa (bai) edo ezezkoa (ez) eskatzen du. */
     public static boolean baieztatu(String mezua) {
         while (true) {
