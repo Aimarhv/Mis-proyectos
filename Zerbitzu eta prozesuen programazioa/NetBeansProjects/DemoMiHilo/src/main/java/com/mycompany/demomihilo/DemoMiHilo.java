@@ -19,6 +19,7 @@ public class DemoMiHilo extends Thread{
       for (int i=0; i<5;i++)
       {
           System.out.println(nombre + " - "+i);
+          //Thread.yield(); // PUZaren erabilera beste hariari utzi
       }
        
     }
