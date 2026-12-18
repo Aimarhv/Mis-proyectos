@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- ActionBar-ean beti ikusgai: bilatzailea -->
+    <item
+        android:id="@+id/action_bilatu"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="@string/aukera_bilatu"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="ifRoom|collapseActionView" />
+
+    <!-- Tokia badago, ActionBar-ean agertuko da -->
+    <item
+        android:id="@+id/action_eguneratu"
+        android:icon="@android:drawable/ic_popup_sync"
+        android:title="@string/aukera_eguneratu"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_partekatu"
+        android:icon="@android:drawable/ic_menu_share"
+        android:title="@string/aukera_partekatu"
+        app:showAsAction="ifRoom" />
+
+    <!-- Gainezkatze-menuan (hiru puntuak) -->
+    <item
+        android:id="@+id/action_ezarpenak"
+        android:title="@string/aukera_ezarpenak"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_laguntza"
+        android:title="@string/aukera_laguntza"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_irten"
+        android:title="@string/aukera_irten"
+        app:showAsAction="never" />
+</menu>

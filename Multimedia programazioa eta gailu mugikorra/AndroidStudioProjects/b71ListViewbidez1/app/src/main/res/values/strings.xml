@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ariketa b7.1 ListView</string>
+    <string name="aukeratu">Sakatu hizkuntza bat:</string>
+
+    <string-array name="hizkuntzak">
+        <item>Gaztelania</item>
+        <item>Euskara</item>
+        <item>Ingelesa</item>
+        <item>Alemana</item>
+        <item>Norvegiera</item>
+    </string-array>
+
+    <string-array name="esaldiak">
+        <item>No hay sábado sin sol, ni mofeta sin olor</item>
+        <item>Ez dago larunbatik eguzkirik gabe, ezta mofetarik usainik gabe</item>
+        <item>There is no Saturday without sun, nor skunk without smell</item>
+        <item>Es gibt keinen Samstag ohne Sonne und kein Stinktier ohne Geruch</item>
+        <item>Det finnes ingen lørdag uten sol, og ingen stinkdyr uten lukt</item>
+    </string-array>
+</resources>

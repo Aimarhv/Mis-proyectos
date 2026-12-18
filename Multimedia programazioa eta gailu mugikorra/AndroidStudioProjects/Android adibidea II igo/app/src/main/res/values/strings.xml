@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Android adibidea II</string>
+    <string name="kodea">Kodea</string>
+    <string name="izena">Izena</string>
+    <string name="txertatu">Txertatu</string>
+    <string name="eguneratu">Eguneratu</string>
+    <string name="ezabatu">Ezabatu</string>
+    <string name="erabiltzaileak">Erabiltzaileak</string>
+    <string name="datuak_hutsik">Ez dago erregistrorik</string>
+    <string name="bete_eremuak">Bete kodea eta izena</string>
+    <string name="bete_kodea">Sartu kodea</string>
+    <string name="txertatuta">Erregistroa txertatu da</string>
+    <string name="txertatu_errorea">Ezin izan da txertatu (kodea errepikatuta egon daiteke)</string>
+    <string name="eguneratuta">%1$d erregistro eguneratu dira</string>
+    <string name="ezabatuta">%1$d erregistro ezabatu dira</string>
+</resources>

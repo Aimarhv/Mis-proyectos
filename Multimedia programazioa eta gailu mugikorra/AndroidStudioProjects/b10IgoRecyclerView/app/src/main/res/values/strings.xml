@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ariketa b10 RecyclerView</string>
+    <string name="irudia_deskribapena">Irudia</string>
+    <string name="izenburua_lehenetsia">Izenburua</string>
+    <string name="deskribapena_lehenetsia">Elementuaren deskribapena</string>
+
+    <string name="elementua_1_izena">1. elementua</string>
+    <string name="elementua_1_desk">Lehen txartelaren deskribapena</string>
+    <string name="elementua_2_izena">2. elementua</string>
+    <string name="elementua_2_desk">Bigarren txartelaren deskribapena</string>
+    <string name="elementua_3_izena">3. elementua</string>
+    <string name="elementua_3_desk">Hirugarren txartelaren deskribapena</string>
+    <string name="elementua_4_izena">4. elementua</string>
+    <string name="elementua_4_desk">Laugarren txartelaren deskribapena</string>
+</resources>

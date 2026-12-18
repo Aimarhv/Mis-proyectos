@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">b13 ActionBar</string>
+    <string name="mezua_hasierakoa">Hautatu ActionBar-eko aukeraren bat</string>
+    <string name="aukera_bilatu">Bilatu</string>
+    <string name="aukera_eguneratu">Eguneratu</string>
+    <string name="aukera_partekatu">Partekatu</string>
+    <string name="aukera_ezarpenak">Ezarpenak</string>
+    <string name="aukera_laguntza">Laguntza</string>
+    <string name="aukera_irten">Irten</string>
+    <string name="bilatu_iradokizuna">Idatzi bilatu nahi duzuna…</string>
+    <string name="hautatutakoa">Hautatutako aukera: %1$s</string>
+    <string name="bilaketa_bidalita">Bilaketa: %1$s</string>
+</resources>

@@ -1,0 +1,132 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    tools:context=".MainActivity2">
+
+
+
+    <TextView
+        android:id="@+id/Titulua"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/barra_fondo"
+        android:gravity="center_vertical|start"
+        android:paddingStart="30dp"
+        android:paddingTop="4dp"
+        android:paddingEnd="8dp"
+        android:paddingBottom="4dp"
+        android:text="@string/titulua"
+        android:textColor="@color/barra_texto"
+        android:textSize="12dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+    <TextView
+        android:id="@+id/tvTitulua2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="@string/titulua2"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/tvSemeAlabak"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/semealabak"
+        android:textSize="18sp" />
+
+
+    <RadioGroup
+        android:id="@+id/rgSemeAlabak"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="8dp"
+        android:layout_gravity="end"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/rbSemeAlabarikGabe"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/semealabarikgabe" />
+
+        <RadioButton
+            android:id="@+id/rbSemeAlabaBat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/semealababat" />
+
+        <RadioButton
+            android:id="@+id/rbSemeAlabaBiEdoGehiago"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/semealababiedogehiago" />
+    </RadioGroup>
+
+    <EditText
+        android:id="@+id/etDirusarrerak"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:ems="12"
+        android:hint="@string/dirusarrerak"
+        android:background="@drawable/textukanpoa"
+        android:importantForAutofill="no"
+        android:inputType="numberDecimal" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnErabakia"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/erabakia" />
+
+        <Button
+            android:id="@+id/btnHustu2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="@string/hustu" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnIrten"
+            android:layout_width="50dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="1dp"
+            android:text="@string/irten"
+            android:textSize="5sp" />
+    </LinearLayout>
+
+
+    <TextView
+        android:id="@+id/tvEmaitza"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    </LinearLayout>
+</LinearLayout>
+

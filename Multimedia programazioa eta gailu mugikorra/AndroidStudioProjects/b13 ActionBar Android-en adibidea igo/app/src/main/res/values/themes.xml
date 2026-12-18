@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ActionBar duen aplikazio-gaia -->
+    <style name="Base.Theme.B13ActionBar" parent="Theme.Material3.DayNight">
+    </style>
+
+    <style name="Theme.B13ActionBar" parent="Base.Theme.B13ActionBar" />
+</resources>

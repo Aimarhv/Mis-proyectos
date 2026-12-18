@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AndroidAimarHeras</string>
+
+    <string name="titulua">Android_Aimar</string>
+    <string name="titulua2">LAGUNTZA ESKAERA</string>
+    <string name="hustu">Hustu</string>
+
+
+    <string name="datupertsonalak">Datu pertsonalak:</string>
+    <string name="izena">Izena</string>
+    <string name="abizena1">Abizena1</string>
+    <string name="abizena2">Abizena2</string>
+    <string name="jaioturtea">Jaioturtea</string>
+    <string name="hurrengoa">Hurrengoa</string>
+    <string name="erroreadatuakfalta">Datu guztiak bete behar dira.</string>
+    <string name="erroreaurtea">Jaiotze-urtea ez da zuzena (1900 baino handiagoa eta uneko urtea baino txikiagoa edo berdina izan behar da).</string>
+    <string name="erroreaadina">Ezin duzu laguntza eskatu: adina 18 eta 65 urte artekoa izan behar da.</string>
+
+
+    <string name="semealabak">Seme-alabak:</string>
+    <string name="semealabarikgabe">Seme-alabarik gabe</string>
+    <string name="semealababat">Seme-alaba bat</string>
+    <string name="semealababiedogehiago">2 seme-alaba edo gehiago</string>
+    <string name="dirusarrerak">Urteko diru-sarrerak</string>
+    <string name="erabakia">ERABAKIA</string>
+    <string name="irten">IRTEN</string>
+    <string name="erroreadatuakfalta2">Datuak falta dira: aukeratu seme-alaba kopurua eta sartu urteko diru-sarrerak.</string>
+    <string name="emaitzaeskaera">%1$s -ren eskaera: %2$s</string>
+    <string name="emaitzaonartua">Onartua</string>
+    <string name="emaitzaatzera">Atzera</string>
+</resources>

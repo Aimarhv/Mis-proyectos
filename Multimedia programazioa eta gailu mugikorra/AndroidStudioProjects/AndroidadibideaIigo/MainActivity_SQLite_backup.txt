@@ -1,0 +1,49 @@
+package com.ikasle.androidadibideaiigo;
+
+import android.database.Cursor;
+import android.database.sqlite.SQLiteDatabase;
+import android.os.Bundle;
+import android.widget.TextView;
+
+import androidx.appcompat.app.AppCompatActivity;
+
+
+public class MainActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+
+        TextView tvErregistroak = findViewById(R.id.tvErregistroak);
+
+        // 'DBErabiltzailea' datu-basea idazteko moduan ireki (1. bertsioa)
+        ErabiltzaileakSQLiteHelper usdbh =
+                new ErabiltzaileakSQLiteHelper(this, "DBErabiltzaileak", null, 1);
+        SQLiteDatabase db = usdbh.getWritableDatabase();
+
+        if (db != null) {
+            // Berriro exekutatzean erregistroak bikoiztu ez daitezen
+            db.execSQL("DELETE FROM Usuarios");
+
+            // 5 erabiltzaile txertatu
+            for (int i = 1; i <= 5; i++) {
+                int codigo = i;
+                String nombre = "Erabiltzailea " + i;
+                db.execSQL("INSERT INTO Usuarios (codigo, nombre) " +
+                        "VALUES (" + codigo + ", '" + nombre + "')");
+            }
+
+            // Egiaztatzeko: erregistroak pantailan erakutsi
+            StringBuilder testua = new StringBuilder();
+            Cursor c = db.rawQuery("SELECT codigo, nombre FROM Usuarios ORDER BY codigo", null);
+            while (c.moveToNext()) {
+                testua.append(c.getInt(0)).append(" - ").append(c.getString(1)).append("\n");
+            }
+            c.close();
+            tvErregistroak.setText(testua.toString());
+
+             // db.close();
+        }
+    }
+}
